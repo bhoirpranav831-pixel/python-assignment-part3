@@ -1,0 +1,5 @@
+Topic 1: Variables store data.
+Topic 2: Lists are ordered.
+Topic 3: Dictionaries store key-value pairs.
+Topic 4: Loops repeat things.
+Topic 5: Functions are useful.
